@@ -1,0 +1,38 @@
+$ make && ./bitcheckers
+
+    a b c d e f g h
+   -----------------
+8 | . b . b . b . b | 8
+7 | b . b . b . b . | 7
+6 | . b . b . b . b | 6
+5 | . . . . . . . . | 5
+4 | . . . . . . . . | 4
+3 | w . w . w . w . | 3
+2 | . w . w . w . w | 2
+1 | w . w . w . w . | 1
+   -----------------
+    a b c d e f g h
+Turn: White (up)
+Commands:
+  move <from> <to>   e.g., move b2 a3
+  save <file>        save game to file
+  load <file>        load game from file
+  show               show board
+  help               this help
+  quit               exit
+White> move b2 a3
+
+    a b c d e f g h
+   -----------------
+8 | . b . b . b . b | 8
+7 | b . b . b . b . | 7
+6 | . b . b . b . b | 6
+5 | . . . . . . . . | 5
+4 | . . . . . . . . | 4
+3 | w w w . w . w . | 3
+2 | . . . w . w . w | 2
+1 | w . w . w . w . | 1
+   -----------------
+    a b c d e f g h
+Turn: Black (down)
+Black> 
